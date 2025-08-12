@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: oliveyoung-config
+data:
+  DB_USER: root
+  JWT_ACCESS_EXPIRATION: "5184000000"
+  JWT_REFRESH_EXPIRATION: "15552000000"

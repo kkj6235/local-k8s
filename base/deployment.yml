@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: oliveyoung-fbu-server
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: oliveyoung-fbu-server
+  template:
+    metadata:
+      labels:
+        app: oliveyoung-fbu-server
+    spec:
+      containers:
+        - name: oliveyoung-fbu-server
+          image: kkj6235/oliveyoung-fbu-server:k8s
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: oliveyoung-config
+            - secretRef:
+                name: oliveyoung-secret
+          ports:
+            - containerPort: 8080
