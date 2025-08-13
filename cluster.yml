@@ -1,0 +1,20 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: oliveyoungfbu-server-2
+  region: ap-northeast-2
+
+vpc:
+  subnets:
+    private:
+      ap-northeast-2a: { id: ${SUBNET_IP_A} }
+      ap-northeast-2c: { id: ${SUBNET_IP_C} }
+
+managedNodeGroups:
+  - name: ng-private
+    instanceType: t3.medium
+    desiredCapacity: 2
+    minSize: 1
+    maxSize: 3
+    privateNetworking: true
