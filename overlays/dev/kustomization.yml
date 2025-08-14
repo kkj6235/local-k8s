@@ -1,5 +1,5 @@
 resources:
-  - ../../base
+  - ../../base/dev
 
 namespace: oliveyoung-fbu-dev
 
