@@ -1,6 +1,9 @@
 resources:
   - ../../base
 
+namespace: oliveyoung-fbu-dev
+
 patches:
   - path: configmap.yml
   - path: secret.yml
+  - path: service.yml

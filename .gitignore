@@ -1,3 +1,4 @@
 # Ignore secrets
 overlays/**/secret.yml
 *.env
+*.pem
