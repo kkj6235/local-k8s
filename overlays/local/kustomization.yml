@@ -1,5 +1,5 @@
 resources:
-  - ../../base
+  - ../../base/local
 
 patches:
   - path: configmap.yml
