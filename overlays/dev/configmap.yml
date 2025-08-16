@@ -6,3 +6,15 @@ data:
   DB_USER: admin
   JWT_ACCESS_EXPIRATION: "5184000000"
   JWT_REFRESH_EXPIRATION: "15552000000"
+  application.properties: |-
+    spring.profiles.include=local
+    spring.application.name=oliveyoung-fbu-server
+    spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+    spring.jpa.database=mysql
+    spring.jpa.show-sql=true
+    spring.jpa.hibernate.ddl-auto=update
+    spring.jpa.properties.hibernate.format_sql=true
+    spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+    spring.datasource.username=admin
+    jwt.access-expiration=5184000000
+    jwt.refresh-expiration=15552000000
