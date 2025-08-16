@@ -7,7 +7,7 @@ data:
   JWT_ACCESS_EXPIRATION: "5184000000"
   JWT_REFRESH_EXPIRATION: "15552000000"
   application.properties: |-
-    spring.profiles.include=local
+    spring.profiles.include=k8s
     spring.application.name=oliveyoung-fbu-server
     spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
     spring.jpa.database=mysql
