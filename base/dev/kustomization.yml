@@ -6,6 +6,6 @@ resources:
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 images:
-- name: ' 336931396776.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server'
+- name: kkj6235/oliveyoung-fbu-server
   newName: 336931396776.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server
   newTag: 52aeed5d
