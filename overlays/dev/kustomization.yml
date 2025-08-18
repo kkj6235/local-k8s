@@ -1,6 +1,5 @@
 resources:
   - ../../base/dev
-  - ingress-class.yml
   - ingress.yml
 
 namespace: argocd
