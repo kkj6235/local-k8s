@@ -2,7 +2,7 @@ resources:
   - ../../base/dev
   - ingress.yml
 
-namespace: argocd
+namespace: oliveyoung-fbu-dev
 
 patches:
   - path: configmap.yml
