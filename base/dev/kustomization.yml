@@ -2,6 +2,7 @@ resources:
 - deployment.yml
 - service.yml
 - configmap.yml
+- ingress-class.yml
 - ingress.yml
 # - secret.yml
 apiVersion: kustomize.config.k8s.io/v1beta1
