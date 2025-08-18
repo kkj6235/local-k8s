@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: oliveyoung-ingress
+  namespace: argocd #파드개수땜에 쩔수없
+  annotations:
+    # alb ingress controller 가 처리하도록 지정
+    kubernetes.io/ingress.class: alb
+    # 외부에서 접근 가능 근데 내부망만 원하면 internal
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    # 파드 단위로 붙게 설정
+    alb.include.kubernetes.io/target-type: ip
+spec:
+  rules:
+    - host: example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: oliveyoung-service
+                port:
+                  number: 8080
