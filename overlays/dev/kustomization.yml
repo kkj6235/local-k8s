@@ -1,7 +1,7 @@
 resources:
   - ../../base/dev
 
-namespace: oliveyoung-fbu-dev
+namespace: argocd
 
 patches:
   - path: configmap.yml
