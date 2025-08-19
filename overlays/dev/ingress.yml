@@ -10,9 +10,7 @@ metadata:
     alb.ingress.kubernetes.io/scheme: internet-facing
     # 파드 단위로 붙게 설정
     alb.ingress.kubernetes.io/target-type: ip
-    # 특정 VPC/서브넷 지정
-    alb.ingress.kubernetes.io/vpc-id: vpc-0dd02eb49168a211b
-    alb.ingress.kubernetes.io/subnets: subnet-03aad4d25781f4313,subnet-07e46cf3d19821aa3
+    alb.ingress.kubernetes.io/healthcheck-path: /health
 spec:
   ingressClassName: "alb-ingress-class"
   rules:
