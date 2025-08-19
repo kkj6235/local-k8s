@@ -3,7 +3,7 @@ kind: Service
 metadata:
   name: oliveyoung-service
 spec:
-  type: NodePort
+  type: ClusterIP
   selector:
     app: oliveyoung-fbu-server
   ports:
