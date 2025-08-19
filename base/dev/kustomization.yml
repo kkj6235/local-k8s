@@ -10,6 +10,9 @@ images:
 - name: ' 336931396776.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server'
   newName: 336931396776.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server
   newTag: 6743897c
+- name: ' 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server'
+  newName: 409492321037.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server
+  newTag: 00e0434b
 - name: kkj6235/oliveyoung-fbu-server
   newName: 336931396776.dkr.ecr.ap-northeast-2.amazonaws.com/oliveyoung-fbu-server
   newTag: 52aeed5d
