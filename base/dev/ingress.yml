@@ -13,8 +13,7 @@ metadata:
 spec:
   ingressClassName: "alb-ingress-class"
   rules:
-    - host: example.com
-      http:
+    - http:
         paths:
           - path: /
             pathType: Prefix
